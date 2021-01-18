@@ -11,6 +11,11 @@ While not required, some tools that don't hurt to learn are:
 
 - Learning how to convert from some 3D model file (obj, fbx) to a Panda3D .egg file
 
+# Installing Panda3D
+
+You can install the most recent version of Panda from this link [here.](https://www.panda3d.org/download/) 
+
+
 # External Links
 https://docs.panda3d.org/1.10/python/tools/pview
 
